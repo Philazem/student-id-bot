@@ -1,4 +1,9 @@
 
 
 
-// hello
+
+{
+  "name": "student-id-bot",
+  "version": "1.0.0",
+  "type": "module"
+}
